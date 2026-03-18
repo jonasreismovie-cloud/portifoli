@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jonasreismovie-cloud.github.io/portfolio-alana/sitemap.xml
